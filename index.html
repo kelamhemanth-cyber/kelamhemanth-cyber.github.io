@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kelam Hemanth Kumar — embedded systems design, robotics, autonomous navigation, sensor fusion, integration and cloud technology.">
+<meta name="theme-color" content="#121c2d">
+<title>Kelam Hemanth Kumar | Engineering Portfolio</title>
+<link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
+</head>
+<body class="portfolio">
+<a class="skip" href="#main">Skip to content</a>
+<header class="sidebar">
+  <a class="identity" href="#overview"><span class="monogram" aria-hidden="true">HK</span><span class="identity-text"><strong>Kelam Hemanth<br>Kumar</strong><span>Embedded Systems Design</span></span></a>
+  <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">Menu <span aria-hidden="true">☰</span></button>
+  <nav class="links" id="nav-links" aria-label="Portfolio sections">
+    <a class="active" href="#overview" aria-current="location"><span class="nav-icon" aria-hidden="true">⌂</span>Overview</a>
+    <a href="#projects"><span class="nav-icon" aria-hidden="true">◇</span>Projects</a>
+    <a href="#skills"><span class="nav-icon" aria-hidden="true">▦</span>Capabilities</a>
+    <a href="#experience"><span class="nav-icon" aria-hidden="true">▤</span>Experience</a>
+    <a href="#education"><span class="nav-icon" aria-hidden="true">◎</span>Education</a>
+    <a href="#contact"><span class="nav-icon" aria-hidden="true">✉</span>Contact</a>
+  </nav>
+  <div class="side-bottom"><div class="available"><span class="dot"></span> Open to opportunities<br><span>Germany · Internship / Werkstudent</span></div><a class="button resume-link" href="resume.html">View résumé</a><div class="side-socials"><a href="https://www.linkedin.com/in/hemanth-kumar-kelam-aa7b37266/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/kelamhemanth-cyber" target="_blank" rel="noopener">GitHub</a></div></div>
+</header>
+<main id="main" class="main-area">
+<section class="overview" id="overview">
+  <div class="overview-context"><span>Embedded systems <b> / </b> Robotics <b> / </b> Cloud</span><span>Bremerhaven, Germany</span></div>
+  <div class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Autonomous systems &amp; embedded engineering</p>
+      <h1>Intelligent systems.<br><em>Real-world motion.</em></h1>
+      <p class="lead">I’m Kelam Hemanth Kumar, an Embedded Systems Design master's student at Hochschule Bremerhaven.</p>
+      <p class="intro">I develop rover control and localization for autonomous navigation, bringing together sensors, algorithms and hardware. My Cognizant experience also spans cloud technologies and IT integration.</p>
+      <div class="actions"><a class="button" href="#projects">Explore projects</a><a class="button secondary" href="resume.html">View résumé</a></div>
+      <div class="hero-tech" aria-label="Areas of focus"><span>Robotics &amp; Control</span><span>Sensor Fusion</span><span>System Testing</span></div>
+    </div>
+    <div class="portrait-panel">
+      <figure class="hero-image portrait">
+        <img src="hemanth-portrait.png" alt="AI-edited professional portrait of Kelam Hemanth Kumar in an illustrative robotics laboratory" width="1122" height="1402">
+        <figcaption><span>Kelam Hemanth Kumar</span><span>Embedded Systems Design</span></figcaption>
+      </figure>
+      <div class="photo-caption">AI-edited portrait · illustrative lab setting</div>
+    </div>
+  </div>
+  <div class="overview-focus"><article><i aria-hidden="true" class="focus-icon cyan">⌁</i><div><h3>Autonomous navigation</h3><p>Control, odometry, path tracking</p></div></article><article><i aria-hidden="true" class="focus-icon violet">◎</i><div><h3>Embedded &amp; FPGA</h3><p>Python, Embedded C, VHDL</p></div></article><article><i aria-hidden="true" class="focus-icon amber">☁</i><div><h3>Cloud &amp; integration</h3><p>Azure, DevOps, Microsoft 365</p></div></article></div>
+</section>
+<section class="wrap section" id="projects"><div class="section-head"><div><p class="eyebrow">Selected engineering work</p><h2>Projects</h2></div><p>Practical projects that connect algorithms, hardware, verification and system-level thinking.</p></div>
+<article class="project feature">
+<div class="project-intro"><div class="project-heading"><div><p class="eyebrow">University team project · Ongoing</p><h3>Autonomous Rover Navigation</h3><p>Developing a tracked mobile robot that follows planned paths, estimates its pose and responds to obstacles.</p><span class="project-status"><span class="dot"></span> In development</span></div></div><figure class="project-image"><img src="rover-illustration.png" alt="Concept illustration of a tracked autonomous research rover" loading="lazy"><figcaption>Autonomous rover concept illustration — not project photography</figcaption></figure></div>
+<div class="workflow" aria-label="System architecture overview"><div><small>Planning</small><b>A* waypoints</b><span>Team-provided CSV</span></div><span class="arrow">→</span><div><small>Localization</small><b>Pose estimation</b><span>Wheel encoders / EKF prediction</span></div><span class="arrow">→</span><div><small>Control</small><b>Pure Pursuit</b><span>Differential drive</span></div><span class="arrow">→</span><div><small>Actuation</small><b>RoboClaw</b><span>Tracked rover</span></div></div>
+<div class="safety-bar"><b>Parallel safety &amp; integration</b><span>LiDAR obstacle monitoring · Safe-stop design · MQTT interface planning</span></div>
+<div class="project-body"><div><h4>My responsibilities</h4><ul><li>Developed rover controller and wheel-encoder odometry using differential-drive kinematics to estimate position and heading.</li><li>Implemented basic Pure Pursuit tracking of A* CSV waypoints from the path-planning team; tested straight and L-shaped paths.</li><li>Worked on encoder-based EKF pose prediction; further LiDAR, IMU and GNSS fusion is planned.</li><li>Coordinated controller, localization, path-planning and obstacle-monitoring integration interfaces.</li></ul></div>
+<div><h4>System integration &amp; validation</h4><ul><li>Jetson AGX Orin, RoboClaw motor controller and wheel encoders.</li><li>Physical rover motion testing, encoder calibration and path tracking.</li><li>Webots simulation, Linux development, debugging and technical documentation.</li><li>Safe-stop and pause/resume architecture under development.</li></ul></div></div>
+<div class="tags"><span>Python</span><span>Jetson AGX Orin</span><span>RoboClaw</span><span>SICK LiDAR</span><span>Pure Pursuit</span><span>EKF</span><span>MQTT</span><span>Webots</span></div>
+<p class="project-note">Team project: path planning and obstacle detection are collaborative interfaces. My primary responsibilities are rover control and sensor fusion. Source code remains private pending publication approval.</p>
+</article>
+<article class="project compact"><div class="spectrum" aria-label="Illustration contrasting energy detection and matched filtering"><div class="spectrum-caption">COGNITIVE RADIO · VHDL</div><div class="signal-row"><div class="signal-label">Energy detection</div><div class="signal"><i style="--v:15%"></i><i style="--v:28%"></i><i style="--v:45%"></i><i style="--v:72%"></i><i style="--v:42%"></i><i style="--v:23%"></i><i style="--v:12%"></i></div></div><div class="signal-row"><div class="signal-label">Matched filter</div><div class="signal match"><i style="--v:5%"></i><i style="--v:9%"></i><i style="--v:22%"></i><i style="--v:96%"></i><i style="--v:22%"></i><i style="--v:9%"></i><i style="--v:5%"></i></div></div><p>Conceptual comparison — not experimental data</p></div><div class="compact-text"><p class="eyebrow">Bachelor's project</p><h3>FPGA-Based Spectrum Sensing for Cognitive Radio</h3><p>Implemented energy-detection and matched-filter spectrum-sensing methods using VHDL to detect primary-user activity. Compared the methods in experimental FPGA testing and analysed matched-filter false-alarm probability.</p><div class="tags"><span>VHDL</span><span>FPGA</span><span>Xilinx ISE 14.7</span><span>Signal processing</span></div></div></article>
+</section>
+<section class="skills-section" id="skills"><div class="wrap section"><div class="section-head"><div><p class="eyebrow">Technical toolkit</p><h2>Skills</h2></div><p>Cross-domain skills developed through academic projects and professional experience.</p></div>
+<div class="skill-grid"><article class="skill"><span class="skill-icon">⌘</span><h3>Embedded systems</h3><p>Python · Embedded C · VHDL · FPGA · Microcontrollers · UART · ADC</p></article><article class="skill"><span class="skill-icon">◎</span><h3>Robotics &amp; control</h3><p>Differential drive · Odometry · Pure Pursuit · EKF prediction · MATLAB/Simulink · Stateflow</p></article><article class="skill"><span class="skill-icon">⌁</span><h3>Hardware &amp; sensors</h3><p>Jetson AGX Orin · RoboClaw · LiDAR · Encoders · IMU/GNSS integration concepts</p></article><article class="skill"><span class="skill-icon">◇</span><h3>Systems &amp; verification</h3><p>UML · SysML · Hardware/software integration · Simulation · Debugging · Test documentation</p></article><article class="skill"><span class="skill-icon">▤</span><h3>Development &amp; IT</h3><p>Linux · Windows · Git · VS Code · Webots · Xilinx ISE · MQTT · Networking · SQL fundamentals</p></article><article class="skill"><span class="skill-icon">☁</span><h3>Cloud &amp; DevOps</h3><p>Azure Functions · Logic Apps · Azure DevOps · Microsoft 365 · Power Automate · Dynamics 365</p></article></div></div></section>
+<section class="wrap section" id="experience"><div class="section-head"><div><p class="eyebrow">Professional background</p><h2>Experience</h2></div><p>Bringing structured delivery, documentation and enterprise IT experience into engineering projects.</p></div>
+<div class="timeline"><article><div class="date">Aug 2024 — Apr 2025</div><div><h3>Cognizant</h3><p class="role">Programmer Analyst Trainee · Microsoft Business Group (MBG)</p><ul><li>Trained in networking, Windows/Linux administration, Python scripting, virtualization, SQL, backup and CI/CD fundamentals.</li><li>Worked with Azure Logic Apps, Azure Functions, Azure DevOps, Microsoft 365, Power Automate and Dynamics 365.</li><li>Supported workflow automation, system integration, migration, documentation and Agile delivery.</li></ul></div></article>
+<article><div class="date">Jan 2024 — Aug 2024</div><div><h3>Startek</h3><p class="role">Criminal Background Verification Associate · Bengaluru, India</p><ul><li>Reviewed records and verified candidate identity and address documents using authorized sources.</li><li>Prepared accurate screening reports while maintaining confidentiality, compliance and timely delivery.</li></ul></div></article></div></section>
+<section id="education" class="wrap section education"><div class="section-head"><div><p class="eyebrow">Academic journey</p><h2>Education</h2></div></div><div class="education-grid"><article><p class="eyebrow">Apr 2026 — Present</p><h3>Hochschule Bremerhaven</h3><p>M.Sc. Embedded Systems Design</p><small>Bremerhaven, Germany</small></article><article><p class="eyebrow">2019 — 2023</p><h3>Vel Tech</h3><p>Bachelor's degree in engineering</p><small>Chennai, India</small></article><article><p class="eyebrow">Intermediate</p><h3>Sri Chaitanya Junior College</h3><p>Mathematics, Physics and Chemistry (MPC)</p><small>India</small></article></div></section>
+<section class="contact" id="contact"><div class="wrap contact-inner"><div><p class="eyebrow">Let's connect</p><h2>Build reliable systems<br>together.</h2><p>Seeking internships and working student roles in robotics, embedded systems, localization, integration &amp; testing, and Azure cloud / IT support.</p></div><div class="contact-links"><a href="https://www.linkedin.com/in/hemanth-kumar-kelam-aa7b37266/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/kelamhemanth-cyber" target="_blank" rel="noopener">GitHub</a><a href="resume.html">Public résumé</a></div></div></section>
+</main><footer><div class="wrap">© 2026 Kelam Hemanth Kumar <a href="#overview">Back to overview</a></div></footer>
+</body></html>
